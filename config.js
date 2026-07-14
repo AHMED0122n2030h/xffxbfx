@@ -1,0 +1,3 @@
+// Backend configuration (Lovable Cloud)
+window.SB_URL = "https://kvvcinxsyavxktcwgwrp.supabase.co";
+window.SB_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt2dmNpbnhzeWF2eGt0Y3dnd3JwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM5OTgyNzUsImV4cCI6MjA5OTU3NDI3NX0.XVa0YPO63mE2Hb0EvSgBoE8eNFZAvMzOkxmFA9kkc3I";
